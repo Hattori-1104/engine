@@ -1,0 +1,25 @@
+{
+	"compilerOptions": {
+		// Build
+		"target": "ES2023",
+		"module": "NodeNext",
+		"rootDir": "./src",
+		"outDir": "./dist",
+		"declaration": true,
+		"declarationMap": true,
+		"noEmitOnError": true,
+		"rewriteRelativeImportExtensions": true,
+
+		// Type checking
+		"strict": true,
+		"skipLibCheck": true,
+		"verbatimModuleSyntax": true,
+		"noUncheckedIndexedAccess": true,
+		"exactOptionalPropertyTypes": true,
+		"noImplicitOverride": true,
+		"noImplicitReturns": true,
+		"noPropertyAccessFromIndexSignature": true,
+		"noFallthroughCasesInSwitch": true
+	},
+	"include": ["src/**/*.ts"]
+}
